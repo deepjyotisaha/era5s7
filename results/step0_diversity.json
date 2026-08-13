@@ -1,0 +1,334 @@
+{
+ "source": "GPT-2 small over TinyStories (English)",
+ "positions": 3048,
+ "nucleus": 0.9,
+ "k_max": 8,
+ "overall": {
+  "mean_kl_nats": 3.506,
+  "median_kl_nats": 3.228,
+  "mean_disagreeing_columns": 5.83,
+  "pct_positions_d_ge_2": 96.5,
+  "pct_positions_d_le_1": 3.5,
+  "mean_mass_intended": 0.224,
+  "mean_mass_other_real": 0.15,
+  "mean_mass_non_words": 0.626
+ },
+ "by_confidence": [
+  {
+   "range": "0.00-0.25",
+   "n": 357,
+   "share_pct": 11.7,
+   "mean_kl": 5.365,
+   "mean_d": 6.34,
+   "mass_intended": 0.038,
+   "mass_other_real": 0.133,
+   "mass_non_words": 0.828
+  },
+  {
+   "range": "0.25-0.50",
+   "n": 1491,
+   "share_pct": 48.9,
+   "mean_kl": 4.137,
+   "mean_d": 6.11,
+   "mass_intended": 0.094,
+   "mass_other_real": 0.171,
+   "mass_non_words": 0.736
+  },
+  {
+   "range": "0.50-0.75",
+   "n": 726,
+   "share_pct": 23.8,
+   "mean_kl": 2.973,
+   "mean_d": 5.95,
+   "mass_intended": 0.242,
+   "mass_other_real": 0.175,
+   "mass_non_words": 0.583
+  },
+  {
+   "range": "0.75-1.01",
+   "n": 474,
+   "share_pct": 15.6,
+   "mean_kl": 0.941,
+   "mean_d": 4.34,
+   "mass_intended": 0.749,
+   "mass_other_real": 0.058,
+   "mass_non_words": 0.193
+  }
+ ],
+ "d_histogram": {
+  "0": 0,
+  "1": 106,
+  "2": 38,
+  "3": 105,
+  "4": 401,
+  "5": 793,
+  "6": 566,
+  "7": 477,
+  "8": 276,
+  "9": 185,
+  "10": 63,
+  "11": 19,
+  "12": 5,
+  "13": 14
+ },
+ "examples": [
+  {
+   "context": " I polish it every day.\"\nAfter",
+   "candidates": [
+    [
+     " a",
+     0.293
+    ],
+    [
+     " the",
+     0.253
+    ],
+    [
+     " that",
+     0.207
+    ],
+    [
+     " Kitty",
+     0.092
+    ],
+    [
+     " Spot",
+     0.053
+    ],
+    [
+     " I",
+     0.041
+    ],
+    [
+     " this",
+     0.036
+    ],
+    [
+     " about",
+     0.025
+    ]
+   ],
+   "d": 5,
+   "k": 8,
+   "kl": 3.5350830984662585,
+   "mass_on_intended": 0.06952413703013538,
+   "mass_on_other_real_words": 0.20092041122151855,
+   "mass_on_non_words": 0.729555451748346
+  },
+  {
+   "context": " polish it every day.\"\nAfter playing",
+   "candidates": [
+    [
+     " with",
+     0.313
+    ],
+    [
+     " around",
+     0.298
+    ],
+    [
+     " the",
+     0.119
+    ],
+    [
+     " a",
+     0.109
+    ],
+    [
+     " Spot",
+     0.083
+    ],
+    [
+     " for",
+     0.032
+    ],
+    [
+     " some",
+     0.024
+    ],
+    [
+     " through",
+     0.024
+    ]
+   ],
+   "d": 7,
+   "k": 8,
+   "kl": 5.780875981894548,
+   "mass_on_intended": 0.006425906625765074,
+   "mass_on_other_real_words": 0.04585664137565905,
+   "mass_on_non_words": 0.9477174519985758
+  },
+  {
+   "context": " it every day.\"\nAfter playing with",
+   "candidates": [
+    [
+     " the",
+     0.606
+    ],
+    [
+     " Spot",
+     0.105
+    ],
+    [
+     " a",
+     0.073
+    ],
+    [
+     " it",
+     0.065
+    ],
+    [
+     " Kitty",
+     0.044
+    ],
+    [
+     " this",
+     0.037
+    ],
+    [
+     " my",
+     0.035
+    ],
+    [
+     " her",
+     0.034
+    ]
+   ],
+   "d": 5,
+   "k": 8,
+   "kl": 3.0950481485131704,
+   "mass_on_intended": 0.19674863223016997,
+   "mass_on_other_real_words": 0.2550560638250299,
+   "mass_on_non_words": 0.5481953039448002
+  },
+  {
+   "context": " every day.\"\nAfter playing with the",
+   "candidates": [
+    [
+     " car",
+     0.813
+    ],
+    [
+     " new",
+     0.063
+    ],
+    [
+     " paint",
+     0.052
+    ],
+    [
+     " cars",
+     0.028
+    ],
+    [
+     " vehicle",
+     0.016
+    ],
+    [
+     " shiny",
+     0.01
+    ],
+    [
+     " headlights",
+     0.01
+    ],
+    [
+     " lights",
+     0.008
+    ]
+   ],
+   "d": 10,
+   "k": 8,
+   "kl": 2.371329455899043,
+   "mass_on_intended": 0.47086757116689515,
+   "mass_on_other_real_words": 0.18936939712438572,
+   "mass_on_non_words": 0.33976303170871913
+  },
+  {
+   "context": " day.\"\nAfter playing with the car",
+   "candidates": [
+    [
+     " for",
+     0.504
+    ],
+    [
+     ",",
+     0.23
+    ],
+    [
+     " a",
+     0.111
+    ],
+    [
+     " and",
+     0.075
+    ],
+    [
+     " in",
+     0.024
+    ],
+    [
+     " I",
+     0.021
+    ],
+    [
+     "'s",
+     0.021
+    ],
+    [
+     " on",
+     0.013
+    ]
+   ],
+   "d": 4,
+   "k": 8,
+   "kl": 2.3716940297408424,
+   "mass_on_intended": 0.1321179397814327,
+   "mass_on_other_real_words": 0.21858954952297974,
+   "mass_on_non_words": 0.6492925106955876
+  },
+  {
+   "context": ".\"\nAfter playing with the car,",
+   "candidates": [
+    [
+     " Spot",
+     0.7
+    ],
+    [
+     " I",
+     0.105
+    ],
+    [
+     " the",
+     0.058
+    ],
+    [
+     " he",
+     0.042
+    ],
+    [
+     " we",
+     0.027
+    ],
+    [
+     " Kitty",
+     0.026
+    ],
+    [
+     " she",
+     0.025
+    ],
+    [
+     " it",
+     0.017
+    ]
+   ],
+   "d": 5,
+   "k": 8,
+   "kl": 2.6128359540454755,
+   "mass_on_intended": 0.24379158531033618,
+   "mass_on_other_real_words": 0.2054945150409373,
+   "mass_on_non_words": 0.5507138996487265
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "positions": 5080,
+ "by_length": [
+  {
+   "bytes": 1,
+   "n": 821,
+   "share_pct": 16.16,
+   "mean_cols_disagree": 5.38,
+   "mean_cost_nats": 2.485,
+   "mass_non_words": 0.532,
+   "mass_real_words": 0.468
+  },
+  {
+   "bytes": 2,
+   "n": 356,
+   "share_pct": 7.01,
+   "mean_cols_disagree": 4.97,
+   "mean_cost_nats": 2.161,
+   "mass_non_words": 0.416,
+   "mass_real_words": 0.584
+  },
+  {
+   "bytes": 3,
+   "n": 544,
+   "share_pct": 10.71,
+   "mean_cols_disagree": 5.14,
+   "mean_cost_nats": 2.682,
+   "mass_non_words": 0.505,
+   "mass_real_words": 0.495
+  },
+  {
+   "bytes": 4,
+   "n": 1498,
+   "share_pct": 29.49,
+   "mean_cols_disagree": 5.77,
+   "mean_cost_nats": 3.484,
+   "mass_non_words": 0.632,
+   "mass_real_words": 0.368
+  },
+  {
+   "bytes": 5,
+   "n": 894,
+   "share_pct": 17.6,
+   "mean_cols_disagree": 6.01,
+   "mean_cost_nats": 3.976,
+   "mass_non_words": 0.694,
+   "mass_real_words": 0.306
+  },
+  {
+   "bytes": 6,
+   "n": 488,
+   "share_pct": 9.61,
+   "mean_cols_disagree": 6.37,
+   "mean_cost_nats": 4.413,
+   "mass_non_words": 0.742,
+   "mass_real_words": 0.258
+  },
+  {
+   "bytes": 7,
+   "n": 255,
+   "share_pct": 5.02,
+   "mean_cols_disagree": 6.87,
+   "mean_cost_nats": 5.381,
+   "mass_non_words": 0.827,
+   "mass_real_words": 0.173
+  },
+  {
+   "bytes": 8,
+   "n": 144,
+   "share_pct": 2.83,
+   "mean_cols_disagree": 7.12,
+   "mean_cost_nats": 5.174,
+   "mass_non_words": 0.79,
+   "mass_real_words": 0.21
+  },
+  {
+   "bytes": 9,
+   "n": 55,
+   "share_pct": 1.08,
+   "mean_cols_disagree": 7.51,
+   "mean_cost_nats": 5.334,
+   "mass_non_words": 0.805,
+   "mass_real_words": 0.195
+  },
+  {
+   "bytes": 10,
+   "n": 15,
+   "share_pct": 0.3,
+   "mean_cols_disagree": 7.2,
+   "mean_cost_nats": 5.645,
+   "mass_non_words": 0.829,
+   "mass_real_words": 0.171
+  },
+  {
+   "bytes": 11,
+   "n": 10,
+   "share_pct": 0.2,
+   "mean_cols_disagree": 7.2,
+   "mean_cost_nats": 6.367,
+   "mass_non_words": 0.903,
+   "mass_real_words": 0.097
+  }
+ ],
+ "three_letter": {
+  "vocabulary_entries_3_bytes": 3725,
+  "alphabetic_only": 2832,
+  "middle_is_vowel_pct": 52.2
+ },
+ "text_covered_by_words_up_to_n_bytes_pct": {
+  "2": 23.2,
+  "3": 33.9,
+  "4": 63.4,
+  "5": 81.0,
+  "6": 90.6
+ },
+ "vocabulary_entries_up_to_n_bytes": {
+  "3": 7384,
+  "4": 14605,
+  "5": 21910
+ }
+}

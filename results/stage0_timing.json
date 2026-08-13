@@ -1,0 +1,62 @@
+{
+ "machine": {
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 26 Model 96 Stepping 0, AuthenticAMD",
+  "torch": "2.13.0+cpu",
+  "cuda": false,
+  "threads": 8,
+  "python": "3.12.10"
+ },
+ "config": {
+  "batch": 32,
+  "vocab_size": 4096,
+  "block_size": 128,
+  "n_layer": 4,
+  "n_head": 4,
+  "d_model": 128,
+  "dropout": 0.0,
+  "char_dim": 256,
+  "pos_dim": 32
+ },
+ "arms": [
+  {
+   "arm": "lookup + ordinary head",
+   "loss_at_init": 7.836,
+   "sec_per_step": 0.2044,
+   "tokens_per_sec": 20034,
+   "params": {
+    "input": 524288,
+    "body": 809728,
+    "head": 524288,
+    "total": 1858304
+   },
+   "minutes_per_10M_tokens": 8.3
+  },
+  {
+   "arm": "kronecker + ordinary head",
+   "loss_at_init": 7.781,
+   "sec_per_step": 0.3021,
+   "tokens_per_sec": 13559,
+   "params": {
+    "input": 1048576,
+    "body": 809728,
+    "head": 524288,
+    "total": 2382592
+   },
+   "minutes_per_10M_tokens": 12.3
+  },
+  {
+   "arm": "kronecker + byte head",
+   "loss_at_init": 22.531,
+   "sec_per_step": 0.3375,
+   "tokens_per_sec": 12136,
+   "params": {
+    "input": 1048576,
+    "body": 809728,
+    "head": 1048576,
+    "total": 2906880
+   },
+   "minutes_per_10M_tokens": 13.7
+  }
+ ]
+}
